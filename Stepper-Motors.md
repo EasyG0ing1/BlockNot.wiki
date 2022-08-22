@@ -1,7 +1,5 @@
 
-I wanted to discuss some of the use cases that I've discovered with BlockNot since writing the library that I think is interesting and this could provide many of you with ideas or even provide answers to questions or problems you might be facing.
-
-Stepper Motors
+# Stepper Motors
 
 I recently took on a project that has required me to think about timing in ways I never have before, because I've never needed to before.
 
