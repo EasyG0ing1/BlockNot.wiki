@@ -1,6 +1,3 @@
-
-# Stepper Motors
-
 I recently took on a project that has required me to think about timing in ways I never have before, because I've never needed to before.
 
 The project is a device that uses three stepper motors to help me build vape coils. And in the world of vape coils, there is a thing called a ```clapton``` which gets its name from the musician, Eric Clapton, but the original implementation of a clapton on a vape coil was to take one wire of a certain gauge, then take another wire of a higher gauge and wrap it around the first wire much like a guitar string.
